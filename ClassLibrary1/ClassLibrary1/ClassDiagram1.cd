@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AirportBoard.Library.Airline" Collapsed="true">
+    <Position X="13" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAgAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Airline.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AirportBoard.Library.ArrivalFlight" Collapsed="true">
+    <Position X="10.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAAAEAAAAAAAgAAAA=</HashCode>
+      <FileName>ArrivalFlight.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AirportBoard.Library.DepartureFlight" Collapsed="true">
+    <Position X="10.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAgAAAEEAAAAAAAAAAA=</HashCode>
+      <FileName>DepartureFlight.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AirportBoard.Library.StatusChangedEventArgs" Collapsed="true">
+    <Position X="7.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Flight.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AirportBoard.Library.Flight" Collapsed="true">
+    <Position X="10.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QEAAABAEAAABAAAEAAAAAwAAAGAAAAEAAAAgAAAAAAA=</HashCode>
+      <FileName>Flight.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="AirportBoard.Library.FlightBoard" Collapsed="true">
+    <Position X="13" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAACAAAAAACAAAgAAAAAAAAAEBAAAAAAQAAQ=</HashCode>
+      <FileName>FlightBoard.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AirportBoard.Library.FlightRepository" Collapsed="true">
+    <Position X="10.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAACAAAAAAAAAAgAIAAAAAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>FlightRepository.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="AirportBoard.Library.IFlight" Collapsed="true">
+    <Position X="7.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAEAAAAAAAAAAAAAQAAACAAAAEAAAAAAAAAAAA=</HashCode>
+      <FileName>IFlight.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

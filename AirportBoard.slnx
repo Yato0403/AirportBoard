@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/ClassLibrary1/">
+    <Project Path="ClassLibrary1/ClassLibrary1/ClassLibrary1.csproj" />
+  </Folder>
+  <Folder Name="/WinFormsApp1/">
+    <Project Path="WinFormsApp1/WinFormsApp1/WinFormsApp1.csproj" />
+  </Folder>
+  <Project Path="AirportBoard.Tests/AirportBoard.Tests.csproj" />
+</Solution>
